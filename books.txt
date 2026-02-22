@@ -1,0 +1,3 @@
+B001,Java Programming,Programming,4500,10
+B002,Harry Potter,Fiction,3000,5
+B003,Database Systems,Education,5000,8

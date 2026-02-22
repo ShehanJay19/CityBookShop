@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="20" styleClass="main-container"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.citybookshop.controller.LoginController">
+
+  <VBox alignment="CENTER" spacing="20" styleClass="card" maxWidth="350">
+    <Label text="City Bookshop" styleClass="title-label" />
+    <Label text="Please login to your account" />
+
+    <VBox spacing="10">
+      <TextField fx:id="txtUsername" promptText="Username" />
+      <PasswordField fx:id="txtPassword" promptText="Password" />
+    </VBox>
+
+    <Button text="Login" onAction="#handleLogin" maxWidth="Infinity"/>
+
+    <Label fx:id="lblMessage" textFill="red"/>
+  </VBox>
+
+</VBox>

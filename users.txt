@@ -1,0 +1,2 @@
+admin,123,Manager
+cash,123,Cashier
